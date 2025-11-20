@@ -202,12 +202,10 @@ You can embed it in your GitHub README or share it separately with the recruiter
 
 ---
 
-## 7. How to Use This for the Interview
+## 7. How to Use This for 
 
-1. Push this repository to your GitHub account.
-2. Share the repository URL with the recruiter.
-3. In the interview, explain:
+1. Explanation
    - How each approach works.
    - Why the stored procedure scales better.
-   - Why EF + LINQ is cleaner and when you would still choose it.
+   - Why EF + LINQ is cleaner, and when you would still choose it.
    - How the Base64Url → Guid converter avoids allocations using spans and stackalloc.
