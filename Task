@@ -1,0 +1,15 @@
+Task 1
+Having tree based, at least 4 level category table, using a console application, write
+code that compare performance of two solutions:
+1. Using Entity Framework (EF) and LINQ build a category tree and display it in the
+console.
+2. Using a T-SQL stored procedure build the category tree and also display it in the
+console.
+Which approach would you prefer and why.
+
+Task 2
+Write memory allocation free base64 url string to guid converter.
+
+The solution code should be placed in a Git repository, and the link should be sent
+to the recruiter for evaluation.
+Good luck!
